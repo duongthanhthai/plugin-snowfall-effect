@@ -1,0 +1,23 @@
+/**
+ * Snowfall Effect CSS
+ */
+
+#snowfall-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: auto;
+    z-index: 9999;
+    background: transparent;
+}
+
+/* Cho phép click-through cho các element bên dưới */
+#snowfall-canvas {
+    pointer-events: auto;
+}
+
+body {
+    cursor: default;
+}
